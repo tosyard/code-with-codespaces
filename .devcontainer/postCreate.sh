@@ -1,1 +1,4 @@
-#!/bin/bashsudo apt-get updatesudo apt-get install -y slecho "export PATH=$PATH:/usr/games" >> ~/.bashrc
+#!/bin/bash
+sudo apt-get update
+sudo apt-get install -y sl
+echo "export PATH=$PATH:/usr/games" >> ~/.bashrc
