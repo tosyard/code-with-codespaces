@@ -1,0 +1,1 @@
+#!/bin/bashsudo apt-get updatesudo apt-get install slecho "export PATH=$PATH:/usr/games" >> ~/.bashrc
